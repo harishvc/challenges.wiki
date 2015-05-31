@@ -13,4 +13,6 @@
 1. [Reverse all words in a sentance](https://github.com/harishvc/challenges/blob/master/reverse-sentance.py)
 2. [Test if a string is a Palindrome. Ignore all non-alphanumeric characters](https://github.com/harishvc/challenges/blob/master/palindrome.py)
 
-## 
+## Basics
+1. [Fibonacci series](https://github.com/harishvc/challenges/blob/master/fibonacci.py)
+2. [Check if a string containing parenthesis'()' is balanced](https://github.com/harishvc/challenges/blob/master/check-matching-parenthesis.py)
