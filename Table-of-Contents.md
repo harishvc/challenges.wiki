@@ -3,6 +3,12 @@
 ## Arrays
 1. [Write a function which finds a closest pair of equal entries](https://github.com/harishvc/challenges/blob/master/closest-matching-pair.py)
 
+## Basics
+1. [Fibonacci series](https://github.com/harishvc/challenges/blob/master/fibonacci.py)
+2. [Check if a string containing parenthesis'()' is balanced](https://github.com/harishvc/challenges/blob/master/check-matching-parenthesis.py)
+3. [How many trailing zeros are in n! (n factorial)](https://github.com/harishvc/challenges/blob/master/factorial-trailingzero.py)
+4. [Find factorial of n](https://github.com/harishvc/challenges/blob/master/factorial.py)
+
 ## Binary Trees
 1. [DFT](https://github.com/harishvc/challenges/blob/master/tree-traversal.py)
 
@@ -16,8 +22,3 @@
 1. [Reverse all words in a sentance](https://github.com/harishvc/challenges/blob/master/reverse-sentance.py)
 2. [Test if a string is a Palindrome. Ignore all non-alphanumeric characters](https://github.com/harishvc/challenges/blob/master/palindrome.py)
 
-## Basics
-1. [Fibonacci series](https://github.com/harishvc/challenges/blob/master/fibonacci.py)
-2. [Check if a string containing parenthesis'()' is balanced](https://github.com/harishvc/challenges/blob/master/check-matching-parenthesis.py)
-3. [How many trailing zeros are in n! (n factorial)](https://github.com/harishvc/challenges/blob/master/factorial-trailingzero.py)
-4. [Find factorial of n](https://github.com/harishvc/challenges/blob/master/factorial.py)
